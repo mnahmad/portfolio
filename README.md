@@ -11,7 +11,7 @@
 
 ## Work Experience
 **Geospatial Platforms Tech Team Lead, CIFOR-ICRAF (_Jan 2021 - Present_)**
-- Leading a team of geospatial developer to establish and maintain different geospatial solution including
+- Leading a team of geospatial developer to establish and maintain several geospatial systems including
   - Geospatial data stores (GeoNode, SpatioTemporal Asset Catalog (STAC))
   - GIS Servers (GeoServer, Titiler)
   - Decision support and data reporting dashboards (developed in RShiny (deployed using Shinyproxy), Python (Django, Dash, Streamlet) and Julia)
@@ -31,14 +31,16 @@
 
 
 ## Projects
-### STAC, Titiler, Nginx
-Details coming soon
+### STAC, Titiler
+[Landscape Alliance STAC Setup](https://stacbrowser100.thegrit.earth)
+- Configured and deployed STAC for my Landscape Alliance (formely know as CIFOR-ICRAF).
+  - N number of datasets in this setup so far.
+- Deployed Titiler by using FastAPI app and Docker container.
 
-
+My **role** in this project was/is
 
 ### Citizen Science based data collection app (Regreening App) _August 2018 - Present_
 [Project website](https://regreeningafrica.org/in-the-news/the-regreening-africa-app/)
-
 
 Led a team of developers to develop and implement a citizen science tool to monitor land restoration project. The Android App. was developed in **Kotlin** while the backend was developed using **Postgres (PostGIS)** and **Python Django (utilizing Django REST Framework)**. The tool was successfully utilized in [Regreening Africa project](https://regreeningafrica.org/in-the-news/the-regreening-africa-app/), helping in collecting (a) 140,000 farmers data, (b) 143,000 farm/plots boundaries (using GNSS) resulting in around 300,000 hectares of area under restoration along with other critical data/insights that are now being utilized by partners in 8 countries in Africa. More than 15 other projects are not using the Regreening App for their land restoration projects. Read more about the App at [this link](https://radrs.icraf.org/).
 
@@ -47,9 +49,15 @@ The Regreening Africa project was selected as UN World Restoration flagships pro
 The Regreening App is under continuous improvements, thus, its an ongoing effort to help partners improve their monitoring and evaluation of land restoration projects. Present development include Rangeland module, revisit functionality etc.
 
 
+My **role** in this project was/is
 
 ### Geospatial capacity development Gambia
 Details coming soon
+
+My **role** in this project was/is
+  - Lead instructur for the session 
+  - 
+
 
 ### Geospatial capacity development for PARSAT project, Chad _January 2018 - December 2019_
 
@@ -71,7 +79,6 @@ My **role** in this project was
   - I developed geospatial component for the app including map view using [osmdroid](https://github.com/osmdroid/osmdroid) and GPS classes.
 
 Africa Tree Finder is an IUCN funded project.
-
 
 
 ### MSc Thesis _Aug 2010 - Jan 2011_
